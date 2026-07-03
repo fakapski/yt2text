@@ -1,0 +1,14 @@
+# Secrets — never commit API keys/tokens
+.secrets/
+
+# Local working notes / scratch
+.workspace/
+
+# Claude Code local state
+.claude/
+
+# Compiled binary
+/yt2text
+
+# macOS
+.DS_Store
